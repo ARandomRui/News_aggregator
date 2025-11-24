@@ -1,0 +1,22 @@
+{
+  "name": "news-aggregator-backend",
+  "version": "0.1.0",
+  "description": "Caches NewsAPI.org articles into SQLite and serves them",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["news", "api", "aggregator"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "sqlite3": "^5.1.7",
+    "axios": "^1.7.9"
+  }
+}
+
